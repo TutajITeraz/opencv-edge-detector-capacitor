@@ -1,0 +1,5 @@
+{
+  "appId": "com.test.opencv",
+  "appName": "OpenCV Test App",
+  "webDir": "dist"
+}

@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+img, canvas {
+  max-width: 500px;
+  border: 1px solid #ccc;
+}
+input {
+  padding: 10px;
+}
